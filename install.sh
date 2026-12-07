@@ -5,6 +5,7 @@ set -euo pipefail
 # Dotfiles to install
 DOTFILES=(
     ".bashrc"
+    ".zshrc"
     ".vimrc"
     ".inputrc"
 )
