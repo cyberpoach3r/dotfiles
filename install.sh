@@ -8,6 +8,7 @@ DOTFILES=(
     ".zshrc"
     ".vimrc"
     ".inputrc"
+    ".tmux.conf"
 )
 
 # Repository root (directory containing this script)
